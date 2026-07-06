@@ -1,0 +1,91 @@
+body{
+    background:#111827;
+    color:white;
+    font-family:Arial, Helvetica, sans-serif;
+    margin:0;
+    padding:0;
+}
+
+header{
+    text-align:center;
+    padding:30px;
+    color:#00d4ff;
+}
+
+.voltar{
+    display:inline-block;
+    margin:20px;
+    color:#00d4ff;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.container{
+    width:90%;
+    max-width:1000px;
+    margin:30px auto;
+}
+
+/* CAPA + HISTÓRIA LADO A LADO */
+.topo{
+    display:flex;
+    gap:20px;
+    align-items:flex-start;
+}
+
+/* CAPA */
+.topo img{
+    width:280px;
+    height:380px;
+    object-fit:cover;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.6);
+}
+
+/* HISTÓRIA */
+.historia{
+    background:#1f2937;
+    padding:20px;
+    border-radius:15px;
+    flex:1;
+}
+
+.historia h3{
+    color:#00d4ff;
+    margin-bottom:10px;
+}
+
+.historia p{
+    color:#ccc;
+    line-height:1.6;
+}
+
+/* OPINIÃO EMBAIXO */
+.opiniao{
+    background:#1f2937;
+    padding:20px;
+    border-radius:15px;
+    margin-top:20px;
+}
+
+.opiniao h3{
+    color:#00d4ff;
+    margin-bottom:10px;
+}
+
+.opiniao p{
+    color:#ccc;
+    line-height:1.6;
+}
+
+/* RESPONSIVO */
+@media (max-width:768px){
+    .topo{
+        flex-direction:column;
+    }
+
+    .topo img{
+        width:100%;
+        height:auto;
+    }
+}
